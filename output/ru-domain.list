@@ -1,8 +1,8 @@
 # NAME: ru-domain.list
 # AUTHOR: ChaCha20-Poly-1305
 # REPO: https://github.com/ChaCha20-Poly-1305/geosite-domain-rule-generator
-# UPDATED: 2026-12-03 04:39:46 CST
-# TOTAL: 2612
+# UPDATED: 2026-12-04 08:15:34 CST
+# TOTAL: 2613
 
 DOMAIN-SUFFIX,1917live.red
 DOMAIN-SUFFIX,1c-bitrix.ru
@@ -1489,6 +1489,7 @@ DOMAIN-SUFFIX,payecom.ru
 DOMAIN-SUFFIX,payment.ru
 DOMAIN-SUFFIX,paywb.com
 DOMAIN-SUFFIX,paywb.ru
+DOMAIN-SUFFIX,payzonaecom.com
 DOMAIN-SUFFIX,penza.ru
 DOMAIN-SUFFIX,perekrestok.com
 DOMAIN-SUFFIX,perekrestok.ru
