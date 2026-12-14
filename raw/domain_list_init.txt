@@ -138,6 +138,7 @@ alefbank.com
 alfa.me
 alfabank.oavdo.amc
 alfabank.ru
+alfabank.sale
 alfabank.st
 alfadirect.ru
 algoritmika.org
@@ -618,6 +619,8 @@ eccdn.co
 edadeal.ru
 edge.geo.kaspersky.com
 edgedns.world
+edna.id
+edna.io
 edu-74.ru
 edu.ru
 edu22.info
@@ -1104,6 +1107,7 @@ kurganobl.ru
 kursk.ru
 kurskduma.ru
 kuzbank.ru
+kvantora.ai
 lamoda.ru
 lanta.ru
 lenobl.ru
@@ -1980,6 +1984,7 @@ t-investlab.ru
 t-j.ru
 t-ofp.ru
 t-pulse.ru
+t-static-wv.ru
 t-static.ru
 t-stekovka.ru
 t-tech.dev
@@ -2016,6 +2021,7 @@ taxiguru.org
 taxitax.org
 taxsee.com
 tb-esim.ru
+tb.ru
 tbank-online.com
 tbank.ru
 tconf.ru
@@ -2062,6 +2068,7 @@ tinsurance.ru
 tinsurancefuture.ru
 tips.tips
 tischenko.su
+tiwi.pro
 tkbbank.ru
 tmiaf.ru
 tochka-tech.com
@@ -2072,6 +2079,7 @@ tolstoycomments.com
 tom.ru
 tomedu.ru
 tomsk.ru
+tomyo.app
 top-fwz1.mail.ru
 top-staging.mail.ru
 top100vk.com
