@@ -1,8 +1,8 @@
 # NAME: ru-domain.list
 # AUTHOR: ChaCha20-Poly-1305
 # REPO: https://github.com/ChaCha20-Poly-1305/geosite-domain-rule-generator
-# UPDATED: 2026-12-14 21:01:35 CST
-# TOTAL: 2621
+# UPDATED: 2026-12-16 02:51:45 CST
+# TOTAL: 2625
 
 DOMAIN-SUFFIX,1917live.red
 DOMAIN-SUFFIX,1c-bitrix.ru
@@ -2059,6 +2059,7 @@ DOMAIN-SUFFIX,time-messenger.ru
 DOMAIN-SUFFIX,timerbank.ru
 DOMAIN-SUFFIX,timeweb.cloud
 DOMAIN-SUFFIX,timeweb.com
+DOMAIN-SUFFIX,timeweb.org
 DOMAIN-SUFFIX,timeweb.tech
 DOMAIN-SUFFIX,timewebcloud.kz
 DOMAIN-SUFFIX,tinkoff-edu.ru
@@ -2122,6 +2123,8 @@ DOMAIN-SUFFIX,tver.ru
 DOMAIN-SUFFIX,tverreg.ru
 DOMAIN-SUFFIX,tvigle.ru
 DOMAIN-SUFFIX,tvoyodbo.online
+DOMAIN-SUFFIX,tw1.ru
+DOMAIN-SUFFIX,tw1.su
 DOMAIN-SUFFIX,twc1.net
 DOMAIN-SUFFIX,twcstorage.ru
 DOMAIN-SUFFIX,tyumen-city.ru
@@ -2328,6 +2331,7 @@ DOMAIN-SUFFIX,wbtek.ru
 DOMAIN-SUFFIX,wbwh.ru
 DOMAIN-SUFFIX,wbwh.tech
 DOMAIN-SUFFIX,web-analytics.wildberries.ru
+DOMAIN-SUFFIX,webtm.ru
 DOMAIN-SUFFIX,webtypikon.ru
 DOMAIN-SUFFIX,webvisor.com
 DOMAIN-SUFFIX,webvisor.org
