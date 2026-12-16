@@ -1,9 +1,10 @@
 # NAME: ru-domain.list
 # AUTHOR: ChaCha20-Poly-1305
 # REPO: https://github.com/ChaCha20-Poly-1305/geosite-domain-rule-generator
-# UPDATED: 2026-12-16 02:51:45 CST
-# TOTAL: 2625
+# UPDATED: 2026-12-16 19:19:00 CST
+# TOTAL: 2627
 
+DOMAIN-SUFFIX,1440.space
 DOMAIN-SUFFIX,1917live.red
 DOMAIN-SUFFIX,1c-bitrix.ru
 DOMAIN-SUFFIX,1l-hit.mail.ru
@@ -892,6 +893,7 @@ DOMAIN-SUFFIX,ikakids.ru
 DOMAIN-SUFFIX,ilovesakura.ru
 DOMAIN-SUFFIX,iltumen.ru
 DOMAIN-SUFFIX,imgsmail.ru
+DOMAIN-SUFFIX,imob.is
 DOMAIN-SUFFIX,in-bank.ru
 DOMAIN-SUFFIX,inbox.ru
 DOMAIN-SUFFIX,informer.yandex.ru
