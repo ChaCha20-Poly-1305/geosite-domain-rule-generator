@@ -1,8 +1,8 @@
 # NAME: ru-domain.list
 # AUTHOR: ChaCha20-Poly-1305
 # REPO: https://github.com/ChaCha20-Poly-1305/geosite-domain-rule-generator
-# UPDATED: 2026-12-27 12:50:10 CST
-# TOTAL: 2632
+# UPDATED: 2026-12-28 13:17:31 CST
+# TOTAL: 2633
 
 DOMAIN-SUFFIX,1440.space
 DOMAIN-SUFFIX,1917live.red
@@ -1402,6 +1402,7 @@ DOMAIN-SUFFIX,oknovrossiu.ru
 DOMAIN-SUFFIX,okolo.app
 DOMAIN-SUFFIX,oktadm.ru
 DOMAIN-SUFFIX,oktech.ru
+DOMAIN-SUFFIX,omgtu.ru
 DOMAIN-SUFFIX,oms.karelia.ru
 DOMAIN-SUFFIX,omsk.ru
 DOMAIN-SUFFIX,omskportal.ru
