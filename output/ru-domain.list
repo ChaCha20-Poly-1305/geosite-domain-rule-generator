@@ -1,8 +1,8 @@
 # NAME: ru-domain.list
 # AUTHOR: ChaCha20-Poly-1305
 # REPO: https://github.com/ChaCha20-Poly-1305/geosite-domain-rule-generator
-# UPDATED: 2026-12-28 13:17:31 CST
-# TOTAL: 2633
+# UPDATED: 2026-12-29 14:22:02 CST
+# TOTAL: 2642
 
 DOMAIN-SUFFIX,1440.space
 DOMAIN-SUFFIX,1917live.red
@@ -1128,12 +1128,14 @@ DOMAIN-SUFFIX,lenta.com
 DOMAIN-SUFFIX,lenta.tech
 DOMAIN-SUFFIX,lerna.ru
 DOMAIN-SUFFIX,lexgarant.com
+DOMAIN-SUFFIX,li.ru
 DOMAIN-SUFFIX,lifestyle-tec.ru
 DOMAIN-SUFFIX,ligadobra.ru
 DOMAIN-SUFFIX,ligastavok-csr.ru
 DOMAIN-SUFFIX,ligastavok.ru
 DOMAIN-SUFFIX,lipetsk.ru
 DOMAIN-SUFFIX,list.ru
+DOMAIN-SUFFIX,liveinternet.ru
 DOMAIN-SUFFIX,livejournal.com
 DOMAIN-SUFFIX,livejournal.net
 DOMAIN-SUFFIX,livetex.me
@@ -1182,6 +1184,8 @@ DOMAIN-SUFFIX,mcs.st
 DOMAIN-SUFFIX,mcx.ru
 DOMAIN-SUFFIX,mdr.ksn.kaspersky-labs.com
 DOMAIN-SUFFIX,medflex.ru
+DOMAIN-SUFFIX,mediametrics.ru
+DOMAIN-SUFFIX,mediascope.net
 DOMAIN-SUFFIX,mediumquality.ru
 DOMAIN-SUFFIX,medlock.ru
 DOMAIN-SUFFIX,medrocket.me
@@ -1617,6 +1621,7 @@ DOMAIN-SUFFIX,reg.com
 DOMAIN-SUFFIX,reg.ru
 DOMAIN-SUFFIX,regard.ru
 DOMAIN-SUFFIX,regionvideo.ru
+DOMAIN-SUFFIX,regprivate.ru
 DOMAIN-SUFFIX,reklama.mail.ru
 DOMAIN-SUFFIX,relap.mail.ru
 DOMAIN-SUFFIX,rencapbank.ru
@@ -2085,6 +2090,7 @@ DOMAIN-SUFFIX,tischenko.su
 DOMAIN-SUFFIX,tiwi.pro
 DOMAIN-SUFFIX,tkbbank.ru
 DOMAIN-SUFFIX,tmiaf.ru
+DOMAIN-SUFFIX,tns-counter.ru
 DOMAIN-SUFFIX,tochka-tech.com
 DOMAIN-SUFFIX,tochka.com
 DOMAIN-SUFFIX,tok.media
@@ -2505,6 +2511,9 @@ DOMAIN-SUFFIX,ya.cc
 DOMAIN-SUFFIX,ya.ru
 DOMAIN-SUFFIX,yabs.yandex.ru
 DOMAIN-SUFFIX,yadi.sk
+DOMAIN-SUFFIX,yadro.com
+DOMAIN-SUFFIX,yadro.ru
+DOMAIN-SUFFIX,yadrocom.ru
 DOMAIN-SUFFIX,yads.tech
 DOMAIN-SUFFIX,yaklass.ru
 DOMAIN-SUFFIX,yakutia.ru
