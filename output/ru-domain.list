@@ -1,8 +1,8 @@
 # NAME: ru-domain.list
 # AUTHOR: ChaCha20-Poly-1305
 # REPO: https://github.com/ChaCha20-Poly-1305/geosite-domain-rule-generator
-# UPDATED: 2026-12-29 14:22:02 CST
-# TOTAL: 2642
+# UPDATED: 2026-12-30 13:28:47 CST
+# TOTAL: 2643
 
 DOMAIN-SUFFIX,1440.space
 DOMAIN-SUFFIX,1917live.red
@@ -2287,6 +2287,7 @@ DOMAIN-SUFFIX,vlbb.ru
 DOMAIN-SUFFIX,vlc.ru
 DOMAIN-SUFFIX,vlg.ru
 DOMAIN-SUFFIX,vmailru.net
+DOMAIN-SUFFIX,vneshtbank.ru
 DOMAIN-SUFFIX,volgadmin.ru
 DOMAIN-SUFFIX,volganet.net
 DOMAIN-SUFFIX,volgoduma.ru
