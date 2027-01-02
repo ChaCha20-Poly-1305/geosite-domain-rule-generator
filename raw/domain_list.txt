@@ -762,6 +762,7 @@ gismeteo.ru
 gismeteo.st
 gitverse.ru
 gks.ru
+glinka.app
 gogettaxi.org
 goicq.org
 gondol.ru
